@@ -1,6 +1,14 @@
 
 import { useState } from 'react';
-import WebApp from '@twa-dev/sdk';
+declare global {
+  interface Window {
+    Telegram?: {
+      WebApp?: {
+        initData: string;
+      };
+    };
+  }
+}
 
 type Row = {
   close: number;
