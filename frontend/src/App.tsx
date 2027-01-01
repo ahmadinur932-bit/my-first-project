@@ -1,5 +1,16 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
+declare global {
+  interface Window {
+    Telegram?: {
+      WebApp?: {
+        initData: string;
+        ready: () => void;
+        expand: () => void;
+      };
+    };
+  }
+}
 
 const API_URL = "https://telegram-market-backend-qlvk.onrender.com";
 const HISTORY_KEY = "orvanta_max_history";
