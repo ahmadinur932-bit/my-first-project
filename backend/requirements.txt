@@ -4,3 +4,4 @@ python-telegram-bot>=21
 python-dotenv>=1
 pandas>=2
 numpy>=1
+python-multipart>=0.0.9
