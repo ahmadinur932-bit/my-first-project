@@ -38,7 +38,7 @@ export default function App() {
     body.append('file', file);
 
     try {
-      const initData = WebApp.initData;
+      const initData = window.Telegram?.WebApp?.initData || '';
 
       if (!initData) {
         throw new Error('Откройте приложение через Telegram.');
