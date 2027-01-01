@@ -11,7 +11,7 @@ export default function App() {
     setBusy(true); setMessage('Анализируем исторические данные…');
     const body = new FormData(); body.append('file', file);
     try {
-      const response = await fetch(fetch('https://telegram-market-backend-qlvk.onrender.com/api/analyze-csv', {, { method: 'POST', body });
+      const response = await fetch('https://telegram-market-backend-qlvk.onrender.com/api/analyze-csv', { method: 'POST', body });
       const data = await response.json();
       if (!response.ok) throw new Error(data.detail || 'Не удалось обработать файл');
       setRows(data.indicators || []);
