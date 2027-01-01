@@ -1,0 +1,6 @@
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-telegram-bot>=21
+python-dotenv>=1
+pandas>=2
+numpy>=1
